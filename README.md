@@ -9,7 +9,7 @@
 ---
 
 ### 👨‍💻 About Me
-- 🎯 Junior **Frontend Developer** actively seeking my first role
+- 🎯  **Frontend Developer** actively seeking my first role
 - ⚖️ Career changer: **LLB, Alexandria University (2025)** turned web developer
 - ⚛️ Building with **React, JavaScript, TypeScript, Next.js, Tailwind CSS, and Supabase**
 - 🚀 Passionate about clean, responsive, and user-friendly web applications
