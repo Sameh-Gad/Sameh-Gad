@@ -1,5 +1,5 @@
 <h1 align="left">Sameh Gad</h1>
-<h3 align="left">Junior Frontend Developer | React • JavaScript • Tailwind CSS | Cairo, Egypt</h3>
+<h3 align="left"> Frontend Developer | React • JavaScript • Tailwind CSS | Cairo, Egypt</h3>
 
 <p align="left">
   <a href="https://www.linkedin.com/in/sameh-gad-704527251"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin"></a>
