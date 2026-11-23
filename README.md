@@ -1,5 +1,5 @@
 <h1 align="left">Sameh Gad</h1>
-<h3 align="left"> Frontend Developer | React • JavaScript • Tailwind CSS | Cairo, Egypt</h3>
+<h3 align="left">Junior Frontend Developer | React • Next.js • TypeScript • JavaScript • Tailwind CSS | Cairo, Egypt</h3>
 
 <p align="left">
   <a href="https://www.linkedin.com/in/sameh-gad-704527251"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin"></a>
@@ -9,7 +9,7 @@
 ---
 
 ### 👨‍💻 About Me
-- 🎯  **Frontend Developer** actively seeking my first role
+- 🎯 Junior **Frontend Developer** actively seeking my first role
 - ⚖️ Career changer: **LLB, Alexandria University (2025)** turned web developer
 - ⚛️ Building with **React, JavaScript, TypeScript, Next.js, Tailwind CSS, and Supabase**
 - 🚀 Passionate about clean, responsive, and user-friendly web applications
