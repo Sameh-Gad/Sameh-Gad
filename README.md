@@ -23,13 +23,13 @@ These are course-based projects with additional implementations and improvements
 
 #### 1. The Wild Oasis – Guest Booking Website
 
-A guest-facing cabin booking application built with Next.js 16, React 19, TypeScript, NextAuth.js v5 (Auth.js), and Supabase. Includes Google sign-in, cabin availability browsing, and reservation creation, editing, and cancellation.
+A guest-facing cabin booking application built with Next.js 16, React 19, TypeScript, Auth.js v5, Supabase, and Tailwind CSS. Includes Google sign-in, cabin availability browsing, and reservation creation, editing, and cancellation.
 
 [GitHub Repository](https://github.com/Sameh-Gad/the-wild-oasis-guest) | [Live Demo](https://the-wild-oasis-guest-five.vercel.app/)
 
 #### 2. The Wild Oasis – Staff Management Dashboard
 
-A hotel staff dashboard built with React 19, Vite, React Router, TanStack Query, Supabase, React Hook Form, and Recharts. Supports cabin and booking management, guest check-in/check-out, settings, and operational reporting.
+A hotel staff dashboard built with React 19, Vite, React Router, TanStack Query, Supabase, React Hook Form, Recharts, and Tailwind CSS 4. Supports cabin and booking management, guest check-in/check-out, settings, and operational reporting.
 
 [GitHub Repository](https://github.com/Sameh-Gad/the-wild-oasis) | [Live Demo](https://the-wild-oasis-seven-taupe.vercel.app/)
 
