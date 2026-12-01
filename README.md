@@ -2,7 +2,7 @@
 <h3 align="left">Junior Frontend Developer | React • Next.js • TypeScript • JavaScript • Tailwind CSS | Cairo, Egypt</h3>
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/sameh-gad-704527251"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin"></a>
+  <a href="https://www.linkedin.com/in/sameh-gad-dev/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin"></a>
   <img src="https://komarev.com/ghpvc/?username=Sameh-Gad&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
@@ -16,10 +16,27 @@
 
 ---
 
-### 🌟 Featured Project
-**[The Wild Oasis](https://github.com/Sameh-Gad/the-wild-oasis)** — Hotel management dashboard built with React, Supabase, TanStack Query, and Tailwind CSS. [Live demo](https://the-wild-oasis-seven-taupe.vercel.app/)
+### 🚀 Featured Projects
 
-_More React projects coming soon._
+These are course-based projects with additional implementations and improvements. Each repository README documents the original course foundations and the work added beyond them.
+
+#### 1. The Wild Oasis – Guest Booking Website
+
+A guest-facing cabin booking application built with Next.js 16, React 19, TypeScript, NextAuth.js v5 (Auth.js), and Supabase. Includes Google sign-in, cabin availability browsing, and reservation creation, editing, and cancellation.
+
+[GitHub Repository](https://github.com/Sameh-Gad/the-wild-oasis-guest) | [Live Demo](https://the-wild-oasis-guest-five.vercel.app/)
+
+#### 2. The Wild Oasis – Staff Management Dashboard
+
+A hotel staff dashboard built with React 19, Vite, React Router, TanStack Query, Supabase, React Hook Form, and Recharts. Supports cabin and booking management, guest check-in/check-out, settings, and operational reporting.
+
+[GitHub Repository](https://github.com/Sameh-Gad/the-wild-oasis) | [Live Demo](https://the-wild-oasis-seven-taupe.vercel.app/)
+
+#### 3. Fast React Pizza
+
+A pizza ordering application built with React 19, React Router, Redux Toolkit, Tailwind CSS 4, and Vite. Includes a live menu, persistent cart, checkout, geolocation-assisted address entry, and order tracking.
+
+[GitHub Repository](https://github.com/Sameh-Gad/fast-react-pizza) | [Live Demo](https://fast-react-pizza-1vd7.vercel.app/)
 
 ---
 
@@ -41,5 +58,5 @@ _More React projects coming soon._
 ---
 
 ### 📫 Connect with Me
-- LinkedIn: [Sameh Gad](https://www.linkedin.com/in/sameh-gad-704527251)
+- LinkedIn: [Sameh Gad](https://www.linkedin.com/in/sameh-gad-dev/)
 - GitHub: [Sameh-Gad](https://github.com/Sameh-Gad)
