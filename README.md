@@ -2,7 +2,7 @@
 <h3 align="left">Junior Frontend Developer | React • Next.js • TypeScript • JavaScript • Tailwind CSS | Cairo, Egypt</h3>
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/sameh-gad-704527251"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin"></a>
+  <a href="https://www.linkedin.com/in/sameh-gad-dev/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin"></a>
   <img src="https://komarev.com/ghpvc/?username=Sameh-Gad&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
@@ -16,10 +16,16 @@
 
 ---
 
-### 🌟 Featured Project
-**[The Wild Oasis](https://github.com/Sameh-Gad/the-wild-oasis)** — Hotel management dashboard built with React, Supabase, TanStack Query, and Tailwind CSS. [Live demo](https://the-wild-oasis-seven-taupe.vercel.app/)
+### 🌟 Featured Projects
 
-_More React projects coming soon._
+**[The Wild Oasis: Guest Website](https://github.com/Sameh-Gad/the-wild-oasis-guest)** · [Live demo](https://the-wild-oasis-guest-five.vercel.app/)
+Cabin booking site for guests, built with Next.js (App Router), TypeScript, Auth.js, Supabase and Tailwind CSS.
+
+**[The Wild Oasis: Staff Dashboard](https://github.com/Sameh-Gad/the-wild-oasis)** · [Live demo](https://the-wild-oasis-seven-taupe.vercel.app/)
+Hotel management dashboard built with React, React Router, Supabase, TanStack Query and Tailwind CSS.
+
+**[Fast React Pizza](https://github.com/Sameh-Gad/fast-react-pizza)** · [Live demo](https://fast-react-pizza-1vd7.vercel.app/)
+Pizza ordering app built with React, React Router, Redux Toolkit and Tailwind CSS.
 
 ---
 
@@ -41,5 +47,5 @@ _More React projects coming soon._
 ---
 
 ### 📫 Connect with Me
-- LinkedIn: [Sameh Gad](https://www.linkedin.com/in/sameh-gad-704527251)
+- LinkedIn: [Sameh Gad](https://www.linkedin.com/in/sameh-gad-dev/)
 - GitHub: [Sameh-Gad](https://github.com/Sameh-Gad)
