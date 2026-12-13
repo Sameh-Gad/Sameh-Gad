@@ -2,7 +2,7 @@
 <h3 align="left">Junior Frontend Developer | React • Next.js • TypeScript • JavaScript • Tailwind CSS | Cairo, Egypt</h3>
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/sameh-gad-dev/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin"></a>
+  <a href="https://www.linkedin.com/in/sameh-gad-704527251"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin"></a>
   <img src="https://komarev.com/ghpvc/?username=Sameh-Gad&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
@@ -61,5 +61,5 @@ A pizza ordering application built with React 19, React Router, Redux Toolkit, T
 ---
 
 ### 📫 Connect with Me
-- LinkedIn: [Sameh Gad](https://www.linkedin.com/in/sameh-gad-dev/)
+- LinkedIn: [Sameh Gad](https://www.linkedin.com/in/sameh-gad-704527251)
 - GitHub: [Sameh-Gad](https://github.com/Sameh-Gad)
